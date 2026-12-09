@@ -2,7 +2,7 @@ module github.com/glasskube/pkg/seekbuf
 
 go 1.26
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/onsi/gomega v1.44.0
 
