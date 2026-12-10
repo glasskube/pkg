@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/glasskube/pkg/compare/crypto/v0.2.1...crypto/v0.2.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/onsi/gomega to v1.45.0 ([#29](https://github.com/glasskube/pkg/issues/29)) ([336c474](https://github.com/glasskube/pkg/commit/336c474239a8e0e40b777edf8822a3e09d3b23fa))
+
 ## [0.2.1](https://github.com/glasskube/pkg/compare/crypto/v0.2.0...crypto/v0.2.1) (2026-10-21)
 
 
